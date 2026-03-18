@@ -1,0 +1,6 @@
+2026/03/16-14:54:16.438 603c Reusing MANIFEST C:\Users\User\Desktop\Server Prueba\.wwebjs_auth\session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/16-14:54:16.448 603c Recovering log #3
+2026/03/16-14:54:16.450 603c Reusing old log C:\Users\User\Desktop\Server Prueba\.wwebjs_auth\session\Default\Local Storage\leveldb/000003.log 
+2026/03/16-15:14:27.140 6cec Level-0 table #5: started
+2026/03/16-15:14:27.155 6cec Level-0 table #5: 19614 bytes OK
+2026/03/16-15:14:27.159 6cec Delete type=0 #3

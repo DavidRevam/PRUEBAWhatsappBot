@@ -1,0 +1,9 @@
+2026/03/18-11:07:15.140 42b8 Reusing MANIFEST C:\Users\User\Desktop\Server Prueba\.wwebjs_auth\session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/18-11:07:15.158 42b8 Recovering log #4
+2026/03/18-11:07:15.161 42b8 Reusing old log C:\Users\User\Desktop\Server Prueba\.wwebjs_auth\session\Default\Local Storage\leveldb/000004.log 
+2026/03/18-13:37:35.573 6670 Level-0 table #8: started
+2026/03/18-13:37:35.579 6670 Level-0 table #8: 14923 bytes OK
+2026/03/18-13:37:35.584 6670 Delete type=0 #4
+2026/03/18-16:07:42.387 6670 Level-0 table #10: started
+2026/03/18-16:07:42.393 6670 Level-0 table #10: 13139 bytes OK
+2026/03/18-16:07:42.398 6670 Delete type=0 #7
